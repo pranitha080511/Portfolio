@@ -186,7 +186,7 @@ export default function Home() {
         REACH OUT
       </a>
       <a
-        href="/prani_final_resume.pdf" 
+        href="/Pranitha_Resume_1.pdf" 
         download="Pranitha_Resume.pdf"
         className="border-2 py-2 px-5 rounded-full text-purple-400 hover:text-white transition duration-300 cursor-pointer text-center"
       >
@@ -280,7 +280,7 @@ export default function Home() {
                 <SlCalender className="text-purple-400" />
                 <span>2023 – 2027</span>
               </div>
-              <p className="text-purple-400 font-semibold text-lg">CGPA: 9.1 / 10 <span className="text-xs md:text-sm text-gray-400 font-normal">(Till 5th Semester)</span></p>
+              <p className="text-purple-400 font-semibold text-lg">CGPA: 8.9 / 10 <span className="text-xs md:text-sm text-gray-400 font-normal">(Till 6th Semester)</span></p>
             </div>
           </div>
 
